@@ -3,10 +3,10 @@
     <h2>School Management Login</h2>
     <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
       <div class="form-group">
-        <label>Email</label>
-        <input type="email" formControlName="email" placeholder="Enter your email" />
-        <div class="error" *ngIf="loginForm.get('email')?.invalid && loginForm.get('email')?.touched">
-          Enter a valid email
+        <label>User Name</label>
+        <input type="text" formControlName="username" placeholder="Enter your username" />
+        <div class="error" *ngIf="loginForm.get('username')?.invalid && loginForm.get('username')?.touched">
+          Enter a valid username
         </div>
       </div>
 
